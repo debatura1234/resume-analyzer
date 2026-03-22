@@ -1,0 +1,8 @@
+python
+java
+c++
+html
+css
+javascript
+sql
+machine learning
